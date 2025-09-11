@@ -92,28 +92,37 @@ npm test
 # Or run once
 npm test -- --watchAll=false
 
-📁 Project Structure
-weather-app/
-├── backend/                  # FastAPI backend
-│   ├── tests/               # Backend unit tests
-│   │   ├── __init__.py
-│   │   └── test_main.py
-│   ├── main.py              # FastAPI application
-│   ├── requirements.txt     # Python dependencies
-│   ├── .env                 # Environment variables
-│   ├── Dockerfile          # Backend container config
-│   └── pytest.ini         # Test configuration
-├── frontend/               # React frontend
-│   ├── src/
-│   │   ├── App.js          # Main React component
-│   │   ├── App.css         # Application styles
-│   │   └── index.js        # React entry point
-│   ├── package.json        # Node.js dependencies
-│   └── Dockerfile         # Frontend container config
-├── docker-compose.yml     # Multi-service orchestration
-├── .env                   # Environment variables for Docker
-├── .gitignore            # Git ignore rules
-├── .readme.md            # this file
+Project Structure
+
+Backend (FastAPI)
+
+backend/main.py - FastAPI application
+backend/requirements.txt - Python dependencies
+backend/.env - Environment variables
+backend/Dockerfile - Container configuration
+backend/pytest.ini - Test configuration
+backend/tests/ - Unit tests directory
+
+test_main.py - Main test file
+
+
+
+Frontend (React)
+
+frontend/src/App.js - Main React component
+frontend/src/App.css - Application styles
+frontend/src/App.test.js - Component tests
+frontend/src/index.js - React entry point
+frontend/package.json - Node.js dependencies
+frontend/Dockerfile - Container configuration
+
+Root Files
+
+docker-compose.yml - Multi-service orchestration
+.env - Environment variables for Docker
+.env.example - Environment template
+.gitignore - Git ignore rules
+README.md - Project documentation
 
 
 
