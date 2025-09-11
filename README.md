@@ -11,7 +11,13 @@ Unit tests for backend
 Docker containerization for consistent deployment
 Docker Compose orchestration for multi-service management
 
-
+🏗Architecture
+┌─────────────────┐    HTTP         ┌─────────────────┐    HTTP         ┌─────────────────┐
+│   React App     │◄──────────────► │   FastAPI       │◄──────────────► │  WeatherAPI.com │
+│   (Frontend)    │                 │   (Backend)     │                 │  (External API) │
+│   Port: 3000    │                 │   Port: 8000    │                 │                 │
+└─────────────────┘                 └─────────────────┘                 └─────────────────┘
+📋 Prerequisites
 
 Node.js (v16 or higher)
 Python (v3.9 or higher)
@@ -85,6 +91,7 @@ npm test
 
 # Or run once
 npm test -- --watchAll=false
+
 📁 Project Structure
 weather-app/
 ├── backend/                  # FastAPI backend
@@ -107,6 +114,9 @@ weather-app/
 ├── .env                   # Environment variables for Docker
 ├── .gitignore            # Git ignore rules
 ├── .readme.md            # this file
+
+
+
 🔧 Configuration
 Environment Variables
 Create .env file in the root directory:
