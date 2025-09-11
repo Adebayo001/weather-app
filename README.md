@@ -11,13 +11,7 @@ Unit tests for backend
 Docker containerization for consistent deployment
 Docker Compose orchestration for multi-service management
 
-🏗️ Architecture
-┌─────────────────┐    HTTP         ┌─────────────────┐    HTTP         ┌─────────────────┐
-│   React App     │◄──────────────► │   FastAPI       │◄──────────────► │  WeatherAPI.com │
-│   (Frontend)    │                 │   (Backend)     │                 │  (External API) │
-│   Port: 3000    │                 │   Port: 8000    │                 │                 │
-└─────────────────┘                 └─────────────────┘                 └─────────────────┘
-📋 Prerequisites
+
 
 Node.js (v16 or higher)
 Python (v3.9 or higher)
