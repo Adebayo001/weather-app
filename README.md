@@ -265,4 +265,4 @@ This project demonstrates:
 ✅ Clean, maintainable code
 ✅ Comprehensive documentation
 
-Built as a technical assessment for full-stack developer position.
+Built as a technical assessment for a full-stack developer internship position.
